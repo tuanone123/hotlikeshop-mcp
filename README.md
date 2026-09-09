@@ -109,7 +109,7 @@ Prefer code? Copy-paste, dependency-free examples live in [`quickstart/`](./quic
 
 ---
 
-## The 18 tools
+## The 19 tools
 
 > 🌍 **International-friendly:** product prices are returned in **both VND and USD** (`price_usd`, live rate), `topup_guide` and `how_to_start` speak **English** (`lang:"en"`), and you can top up with **USDT (TRC20/EVM)** — no Vietnamese required.
 
@@ -139,7 +139,7 @@ Prefer code? Copy-paste, dependency-free examples live in [`quickstart/`](./quic
 
 > Get your API key at [hotlikeshop.com/profile](https://hotlikeshop.com/profile) → **API**. The two-step quote → confirm flow means an AI agent can never silently drain your balance.
 
-### 🧰 MMO utilities — free (4)
+### 🧰 MMO utilities — free (5)
 
 | Tool | What it does |
 |------|--------------|
@@ -147,6 +147,7 @@ Prefer code? Copy-paste, dependency-free examples live in [`quickstart/`](./quic
 | `check_health_bulk` | Bulk live/dead check for up to 20 accounts (Facebook / Instagram / Telegram / TikTok). |
 | `deep_inspect` | Deep public profile lookup (followers, bio, verified, media / members / avatar). |
 | `topup_guide` | Explain how to add funds. Info only — MCP never processes payments. |
+| `get_2fa` | Generate the current 6-digit 2FA/TOTP code from a Base32 secret (Google Authenticator style). Computed locally, never stored. |
 
 ---
 
