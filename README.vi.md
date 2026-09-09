@@ -107,7 +107,7 @@ curl -X POST https://hotlikeshop.com/api/mcp \
 
 ---
 
-## 18 công cụ (tools)
+## 19 công cụ (tools)
 
 > 🌍 **Thân thiện khách quốc tế:** giá sản phẩm trả về **cả VND lẫn USD** (`price_usd`, tỷ giá động), `topup_guide` và `how_to_start` có **tiếng Anh** (`lang:"en"`), và có thể nạp bằng **USDT (TRC20/EVM)**.
 
@@ -137,7 +137,7 @@ curl -X POST https://hotlikeshop.com/api/mcp \
 
 > Lấy API key tại [hotlikeshop.com/profile](https://hotlikeshop.com/profile) → **API**. Quy trình báo giá → xác nhận 2 bước bảo đảm AI không thể âm thầm tiêu hết số dư.
 
-### 🧰 Tiện ích MMO — miễn phí (4)
+### 🧰 Tiện ích MMO — miễn phí (5)
 
 | Tool | Chức năng |
 |------|-----------|
@@ -145,6 +145,7 @@ curl -X POST https://hotlikeshop.com/api/mcp \
 | `check_health_bulk` | Kiểm tra sống/chết hàng loạt tối đa 20 tài khoản (Facebook / Instagram / Telegram / TikTok). |
 | `deep_inspect` | Soi sâu hồ sơ công khai (follower, bio, verified, media / thành viên / avatar). |
 | `topup_guide` | Hướng dẫn nạp tiền. Chỉ thông tin — MCP không xử lý thanh toán. |
+| `get_2fa` | Sinh mã 2FA/TOTP 6 số hiện tại từ khóa Base32 (kiểu Google Authenticator). Tính cục bộ, không lưu. |
 
 ---
 
