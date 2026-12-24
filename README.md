@@ -11,6 +11,8 @@
 [![hotlikeshop-mcp MCP server](https://glama.ai/mcp/servers/tuanone123/hotlikeshop-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tuanone123/hotlikeshop-mcp)
 [![Website](https://img.shields.io/badge/website-hotlikeshop.com-ff2d55)](https://hotlikeshop.com)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tuanone123-hotlikeshop-mcp-9c7cc310/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tuanone123-hotlikeshop-mcp-9c7cc310)
+
 🌐 **[English](./README.md)** · **[🇻🇳 Tiếng Việt](./README.vi.md)**
 
 [![hotlikeshop-mcp MCP server](https://glama.ai/mcp/servers/tuanone123/hotlikeshop-mcp/badges/card.svg)](https://glama.ai/mcp/servers/tuanone123/hotlikeshop-mcp)
